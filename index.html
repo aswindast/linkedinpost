@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=globe,more_horiz,close,thumb_up,comment,repeat,forward" />
+    <style>
+        *{
+            margin:0;
+            padding: 0;
+            box-sizing: border-box;
+            
+        }
+        body{
+            max-width: 900px;
+            margin: auto;
+            padding: 20px;
+            background-color: #ffffff;
+            font-family: Arial, sans-serif;
+        }
+        header{
+            background: #c9bfbf;
+        }
+        .profilesection{
+           
+            display: flex;
+            padding-left: 10px;
+            height: 100px;
+            align-items: center;
+            display: flex;
+
+        }
+        .img1{
+            width: 75px;
+            height: 75px;
+            border-radius: 50%;
+            
+        }
+        .profileright{
+            padding-left: 10px;
+        }
+        .profileright span{
+            font-weight: 100;
+            color: rgb(94, 92, 92);
+        }
+        .profile-font{
+            font-weight: 100;
+            color: rgb(94, 92, 92);
+        }
+        .details{
+            display: flex;
+            justify-content: space-between;
+        }
+
+
+
+        .actionsection{
+            padding-right: 10px;
+            align-content: center;
+            
+            display: flex;
+            gap: 20px;
+            
+            
+        }
+        button{
+            background:none;
+            border: none;
+            
+        }
+        .followbutton{
+            color: rgb(79, 79, 200);
+            font-weight: 600;
+            font-size: medium;
+        }
+        .description{
+            padding:  10px 12px;
+            line-height: 1.5;
+        }
+        .img2{
+            margin-top: 16px;
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            
+        }
+        .below-img{
+            display: flex;
+            justify-content: space-between;
+            font-size:small;
+            align-items: center;
+            padding: 12px 20px;
+            font-weight: 100;
+            color: rgb(94, 92, 92);
+        }
+        .bottom-bar{
+            display: flex;
+            justify-content:space-between;
+        }
+        .bottom-bar button{
+            display: flex;
+            align-items: center;
+            gap:8px;
+            font-size: 16px;
+            color: rgb(0, 0, 0);
+            margin:0 22px
+        }
+        
+        
+        
+
+    </style>
+</head>
+<body>
+    <div class="post-container">
+    <header>
+        <div class="details">
+            <div class="profilesection">
+                <img class="img1" src="150.jpg" alt="profile image">
+                <div class="profileright">
+                    <h3>Ananya Sharma<span>. 2nd</span></h3>
+                    <p class="profile-font">Frontend Developer at infosys| React & Next.js
+                   <br> 2h . <span class="material-symbols-outlined">globe</span></p>
+                    
+                </div>
+
+            </div>
+            
+                <div class="actionsection"><button class="followbutton">+ Follow</button>
+                    <button class="menu"><span class="material-symbols-outlined">more_horiz </span></button> 
+                    <button class="close"><span class="material-symbols-outlined">close</span></button>
+                </div>
+
+
+           
+        </div>
+    </header>
+    <main>
+        <div class="description">
+            <p>Just shipped my first Next.js app to production! 🚀 Server Components took a while to click, but once they did, everything felt simpler. Big thanks to my mentors for the guidance</p>
+        </div>
+        <div>
+            <img class="img2" src="main.jpg" alt="hero image">
+            <div class="below-img">
+                <p>248</p>
+                <p>32 comments . 12 reposts</p>
+            </div>
+        </div>
+
+    </main>
+    <div class="bottom-bar">
+        <button class="Like"> <span class="material-symbols-outlined">thumb_up</span>Like</button>
+        <button class="Comment"> <span class="material-symbols-outlined">comment</span>Comment</button>
+        <button class="Repost"> <span class="material-symbols-outlined">repeat</span>Repost</button>
+        <button class="sent"> <span class="material-symbols-outlined">forward</span>share</button>
+    </div>
+</div>
+</body>
+</html>
